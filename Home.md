@@ -1,9 +1,9 @@
 Welcome to the PuzzlePrototype wiki!
 
-■A* path $100
-⇒最短ルートパス探索
-⇒Unity5 PathFinding
 
+***
+A* 最短ルートパス探索　Unity5 PathFinding
+***
 ⇒
 http://softimage-houdini.blogspot.jp/2011/06/unityastarpathfinding.html
 
